@@ -1,0 +1,122 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #70c5ce;
+}
+
+canvas {
+    border: 1px solid #000;
+}
+
+#gameCanvas {
+    background-image: url('imagini/imagine-fundal.png');
+    background-size: cover;
+}
+
+@font-face {
+    font-family: 'CustomFont';
+    src: url('imagini/04b_19.ttf') format('truetype');
+}
+
+#resetButton {
+    position: absolute;
+    bottom: 120px;
+    left: 653px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #e1d694;
+    color: white;
+    border: 1;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'CustomFont';
+    text-shadow: -1px -1px 0 #000,  
+                   1px -1px 0 #000,
+                  -1px  1px 0 #000,
+                   1px  1px 0 #000;
+}
+
+#resetButton:hover {
+    background-color: #82e38d;
+}
+
+#muteButton {
+    position: absolute;
+    bottom: 120px;
+    left: 854px;
+    padding: 10px 20px;
+    width: 200px; 
+    height: 40px; 
+    font-size: 16px;
+    background-color: #e1d694;
+    color: white;
+    border: 1; 
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'CustomFont';
+    text-shadow: -1px -1px 0 #000,  
+                   1px -1px 0 #000,
+                  -1px  1px 0 #000,
+                   1px  1px 0 #000;
+}
+
+#muteButton:hover {
+    background-color: #82e38d;
+}
+
+#welcomeMenu {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: flex-start; 
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+#startButton {
+    padding: 15px 30px;
+    font-size: 20px;
+    background-color: #e1d694;
+    color: white;
+    border: 1;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'CustomFont';
+    text-shadow: -1px -1px 0 #000,  
+                   1px -1px 0 #000,
+                  -1px  1px 0 #000,
+                   1px  1px 0 #000;
+}
+
+#startButton:hover {
+    background-color: #82e38d;
+}
+
+#flappyBirdImage {
+    max-width: 100%; 
+    max-height: 80px;
+}
+
+#creatorText {
+    font-family: 'CustomFont';
+    color: white;
+    text-shadow: -1px -1px 0 #000,  
+                   1px -1px 0 #000,
+                  -1px  1px 0 #000,
+                   1px  1px 0 #000;
+    margin-bottom: 20px; 
+    font-size: 16px;
+}
+
+#resetButton, #muteButton {
+    display: none;
+    
+}
+
